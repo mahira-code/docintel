@@ -1,0 +1,14 @@
+pandas
+numpy
+pypdf
+fastapi
+uvicorn
+streamlit
+chromadb
+sentence-transformers
+langchain
+langchain-community
+pydantic
+pytest
+python-multipart
+requests
